@@ -2,7 +2,7 @@
 
 # 🎮 `SHENR[0N]` · 🤖 AI Programmer
 
-**Full-stack developer with extensive experience of building workflows in the Microsoft ecosystem.**
+**Full-stack developer focused on the Microsoft ecosystem.**
 
 I work with modern .NET and agentic AI, including local LLMs, to turn new ideas into fun, useful projects.
 
@@ -14,8 +14,10 @@ I work with modern .NET and agentic AI, including local LLMs, to turn new ideas 
 
 ---
 
-<img src="./github-metrics.svg" alt="GitHub metrics dashboard for dalailmao" width="100%" />
+<img src="./profile-dashboard.svg" alt="Technology skills and GitHub language breakdown for SHENR[0N]" width="100%" />
 
-<sub>Player stats, coding activity, languages, and achievements — updated daily.</sub>
+## 📈 GITHUB METRICS
+
+<img src="./github-metrics.svg" alt="GitHub join date, contributions, repository count, commit activity, and contribution calendar" width="100%" />
 
 </div>

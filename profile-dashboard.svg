@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" role="img" aria-labelledby="title description">
+  <title id="title">SHENR[0N] technology skills and GitHub language breakdown</title>
+  <desc id="description">Technology skill rings for .NET and C#, Angular, Azure and DevOps, data platforms, architecture, and agentic AI. C# and .NET are highlighted as the primary language. Public repository language shares are JavaScript 72.25 percent, HTML 10.98 percent, C# 7.58 percent, ASP.NET 4.07 percent, TypeScript 3.92 percent, and CSS 1.19 percent.</desc>
+  <rect width="1000" height="900" rx="24" fill="#0b1020"/>
+  <rect x="1" y="1" width="998" height="898" rx="23" fill="none" stroke="#24304a" stroke-width="2"/>
+
+  <text x="34" y="48" fill="#f3f4f6" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="1.5">SKILL TREE</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="24" y="96" width="308" height="154" rx="16" fill="#111a2b" stroke="#25344d"/>
+    <circle cx="92" cy="173" r="47" fill="none" stroke="#26364f" stroke-width="8"/>
+    <circle cx="92" cy="173" r="47" fill="none" stroke="#a78bfa" stroke-width="8" stroke-linecap="round" stroke-dasharray="280.54 295.31" transform="rotate(-90 92 173)"/>
+    <text x="92" y="178" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">95</text>
+    <text x="92" y="198" fill="#94a3b8" font-size="10" text-anchor="middle">/100</text>
+    <text x="155" y="160" fill="#f8fafc" font-size="18" font-weight="700">.NET / C#</text>
+    <text x="155" y="184" fill="#aab8cf" font-size="13">Modern .NET</text>
+    <text x="155" y="205" fill="#aab8cf" font-size="13">ASP.NET Core · Web APIs</text>
+
+    <rect x="346" y="96" width="308" height="154" rx="16" fill="#111a2b" stroke="#25344d"/>
+    <circle cx="414" cy="173" r="47" fill="none" stroke="#26364f" stroke-width="8"/>
+    <circle cx="414" cy="173" r="47" fill="none" stroke="#fb7185" stroke-width="8" stroke-linecap="round" stroke-dasharray="236.25 295.31" transform="rotate(-90 414 173)"/>
+    <text x="414" y="178" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">80</text>
+    <text x="414" y="198" fill="#94a3b8" font-size="10" text-anchor="middle">/100</text>
+    <text x="477" y="160" fill="#f8fafc" font-size="18" font-weight="700">Angular</text>
+    <text x="477" y="184" fill="#aab8cf" font-size="13">Front-end development</text>
+    <text x="477" y="205" fill="#aab8cf" font-size="13">Modern web applications</text>
+
+    <rect x="668" y="96" width="308" height="154" rx="16" fill="#111a2b" stroke="#25344d"/>
+    <circle cx="736" cy="173" r="47" fill="none" stroke="#26364f" stroke-width="8"/>
+    <circle cx="736" cy="173" r="47" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-dasharray="221.48 295.31" transform="rotate(-90 736 173)"/>
+    <text x="736" y="178" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">75</text>
+    <text x="736" y="198" fill="#94a3b8" font-size="10" text-anchor="middle">/100</text>
+    <text x="799" y="160" fill="#f8fafc" font-size="18" font-weight="700">Azure / DevOps</text>
+    <text x="799" y="184" fill="#aab8cf" font-size="13">Cloud infrastructure</text>
+    <text x="799" y="205" fill="#aab8cf" font-size="13">Azure DevOps · delivery</text>
+
+    <rect x="24" y="270" width="308" height="154" rx="16" fill="#111a2b" stroke="#25344d"/>
+    <circle cx="92" cy="347" r="47" fill="none" stroke="#26364f" stroke-width="8"/>
+    <circle cx="92" cy="347" r="47" fill="none" stroke="#34d399" stroke-width="8" stroke-linecap="round" stroke-dasharray="265.78 295.31" transform="rotate(-90 92 347)"/>
+    <text x="92" y="352" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">90</text>
+    <text x="92" y="372" fill="#94a3b8" font-size="10" text-anchor="middle">/100</text>
+    <text x="155" y="334" fill="#f8fafc" font-size="18" font-weight="700">Data platforms</text>
+    <text x="155" y="358" fill="#aab8cf" font-size="13">SQL Server · relational</text>
+    <text x="155" y="379" fill="#aab8cf" font-size="13">MongoDB · NoSQL</text>
+
+    <rect x="346" y="270" width="308" height="154" rx="16" fill="#111a2b" stroke="#25344d"/>
+    <circle cx="414" cy="347" r="47" fill="none" stroke="#26364f" stroke-width="8"/>
+    <circle cx="414" cy="347" r="47" fill="none" stroke="#fbbf24" stroke-width="8" stroke-linecap="round" stroke-dasharray="250.99 295.31" transform="rotate(-90 414 347)"/>
+    <text x="414" y="352" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">85</text>
+    <text x="414" y="372" fill="#94a3b8" font-size="10" text-anchor="middle">/100</text>
+    <text x="477" y="334" fill="#f8fafc" font-size="18" font-weight="700">Architecture</text>
+    <text x="477" y="358" fill="#aab8cf" font-size="13">Microservices</text>
+    <text x="477" y="379" fill="#aab8cf" font-size="13">System design · Web APIs</text>
+
+    <rect x="668" y="270" width="308" height="154" rx="16" fill="#111a2b" stroke="#25344d"/>
+    <circle cx="736" cy="347" r="47" fill="none" stroke="#26364f" stroke-width="8"/>
+    <circle cx="736" cy="347" r="47" fill="none" stroke="#818cf8" stroke-width="8" stroke-linecap="round" stroke-dasharray="236.25 295.31" transform="rotate(-90 736 347)"/>
+    <text x="736" y="352" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">80</text>
+    <text x="736" y="372" fill="#94a3b8" font-size="10" text-anchor="middle">/100</text>
+    <text x="799" y="334" fill="#f8fafc" font-size="18" font-weight="700">Agentic AI</text>
+    <text x="799" y="358" fill="#aab8cf" font-size="13">AI agents · orchestration</text>
+    <text x="799" y="379" fill="#aab8cf" font-size="13">Local LLM experimentation</text>
+  </g>
+
+  <path d="M32 457 H968" stroke="#26344b"/>
+  <text x="34" y="493" fill="#f3f4f6" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1">LANGUAGE PROFILE</text>
+  <rect x="24" y="533" width="952" height="66" rx="14" fill="#171c35" stroke="#5141a5"/>
+  <rect x="24" y="533" width="5" height="66" rx="2.5" fill="#a78bfa"/>
+  <text x="48" y="560" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">PRIMARY LANGUAGE</text>
+  <text x="48" y="584" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">C# / .NET</text>
+  <text x="950" y="572" fill="#aab8cf" font-family="Segoe UI, Arial, sans-serif" font-size="13" text-anchor="end">Main development stack</text>
+
+  <text x="34" y="636" fill="#f3f4f6" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1">GITHUB REPOSITORY CODE MIX</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="24" y="672" width="464" height="64" rx="14" fill="#111a2b" stroke="#25344d"/>
+    <text x="44" y="698" fill="#f8fafc" font-size="15" font-weight="600">JavaScript</text>
+    <text x="467" y="698" fill="#f8fafc" font-size="15" font-weight="700" text-anchor="end">72.25%</text>
+    <rect x="44" y="713" width="424" height="8" rx="4" fill="#26364f"/>
+    <rect x="44" y="713" width="306" height="8" rx="4" fill="#facc15"/>
+
+    <rect x="512" y="672" width="464" height="64" rx="14" fill="#111a2b" stroke="#25344d"/>
+    <text x="532" y="698" fill="#f8fafc" font-size="15" font-weight="600">HTML</text>
+    <text x="955" y="698" fill="#f8fafc" font-size="15" font-weight="700" text-anchor="end">10.98%</text>
+    <rect x="532" y="713" width="424" height="8" rx="4" fill="#26364f"/>
+    <rect x="532" y="713" width="47" height="8" rx="4" fill="#e879f9"/>
+
+    <rect x="24" y="746" width="464" height="64" rx="14" fill="#111a2b" stroke="#25344d"/>
+    <text x="44" y="772" fill="#f8fafc" font-size="15" font-weight="600">C#</text>
+    <text x="467" y="772" fill="#f8fafc" font-size="15" font-weight="700" text-anchor="end">7.58%</text>
+    <rect x="44" y="787" width="424" height="8" rx="4" fill="#26364f"/>
+    <rect x="44" y="787" width="32" height="8" rx="4" fill="#a78bfa"/>
+
+    <rect x="512" y="746" width="464" height="64" rx="14" fill="#111a2b" stroke="#25344d"/>
+    <text x="532" y="772" fill="#f8fafc" font-size="15" font-weight="600">ASP.NET</text>
+    <text x="955" y="772" fill="#f8fafc" font-size="15" font-weight="700" text-anchor="end">4.07%</text>
+    <rect x="532" y="787" width="424" height="8" rx="4" fill="#26364f"/>
+    <rect x="532" y="787" width="17" height="8" rx="4" fill="#38bdf8"/>
+
+    <rect x="24" y="820" width="464" height="64" rx="14" fill="#111a2b" stroke="#25344d"/>
+    <text x="44" y="846" fill="#f8fafc" font-size="15" font-weight="600">TypeScript</text>
+    <text x="467" y="846" fill="#f8fafc" font-size="15" font-weight="700" text-anchor="end">3.92%</text>
+    <rect x="44" y="861" width="424" height="8" rx="4" fill="#26364f"/>
+    <rect x="44" y="861" width="17" height="8" rx="4" fill="#0ea5e9"/>
+
+    <rect x="512" y="820" width="464" height="64" rx="14" fill="#111a2b" stroke="#25344d"/>
+    <text x="532" y="846" fill="#f8fafc" font-size="15" font-weight="600">CSS</text>
+    <text x="955" y="846" fill="#f8fafc" font-size="15" font-weight="700" text-anchor="end">1.19%</text>
+    <rect x="532" y="861" width="424" height="8" rx="4" fill="#26364f"/>
+    <rect x="532" y="861" width="5" height="8" rx="2.5" fill="#a78bfa"/>
+  </g>
+</svg>
